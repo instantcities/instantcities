@@ -180,7 +180,7 @@
       {%- endif %}{% endfor %}
       <a href="{{ T.urls.cities }}">{{ T.all_cities }}</a>
     </p>
-    <p>{% assign credits = CT.credits | default: C.credits %}{% if credits %}{{ credits }} {% endif %}{{ T.made_by }} <a href="https://woutersmet.com/">Wouter Smet</a>.</p>
+    <p>{% assign credits = CT.credits | default: C.credits %}{% if credits %}{{ credits }} {% endif %}{{ T.made_by }} <a href="https://woutersmet.com/">Wouter Smet</a> {{ T.part_of }} <a href="https://reality.tinkertanks.com/">Tinkertanks Reality</a>.</p>
     {% include footer-links.html %}
   </footer>
 

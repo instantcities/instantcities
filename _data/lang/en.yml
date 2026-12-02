@@ -88,6 +88,7 @@ screenshots: "Screenshots"
 play_game: "Play %g"
 other_cities: "Other cities:"
 made_by: "Made by"
+part_of: "as part of"
 country_where: "Where %c lies %k" # %k: in_country
 country_capital: "%c %k, whose capital is %p (the square)."
 country_is_capital: "%c %k, of which it is the capital."
